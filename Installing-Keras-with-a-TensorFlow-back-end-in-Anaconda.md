@@ -1,6 +1,6 @@
 ## **Installing Anaconda**
 
-Use the following link to download and install it. Select the 64-bit graphical installer for Python 3.7.
+Use the following link to download and install Anaconda Navigator. Select the 64-bit graphical installer for Python 3.7.
 
 https://www.anaconda.com/download/
 
