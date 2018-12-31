@@ -15,56 +15,72 @@ Next up, we'll proceed with the **TensorFlow (tf) and Keras** installation. When
 
 So, let's get going. Open up a command prompt.
 
-Create a virtual environment: 
+Create a virtual environment:
+
 `conda create --name myenv`
+
 Replace _myenv_ with any name you prefer. 
 
 Activate the environment:
+
 `activate myenv`
 
 Now, to start installing packages. We'll be doing this in the same command prompt. After activating your virtual environment, run the following lines of code **in the same order**. 
 
 Let's start with **iPython** and **Jupyter**, because we'll need to work with Jupyter Notebooks:
+
 `conda install ipython`
+
 `conda install jupyter`
 
 Next, **Pandas** which contains a ton of tools for data preprocessing:
+
 `conda install pandas`
 
 Then comes **scipy**, which is a dependency of Keras (used for scientific computing):
+
 `conda install scipy`
 
 And **numpy**, (duh):
+
 `conda install -c anaconda numpy`
 
-Then, we'll need **scikit-learn** which contains a diverse range of machine learning models (another duh):
+Then, we'll need **scikit-learn** which contains a diverse range of machine learning models (again, duh):
+
 `conda install scikit-learn`
 
 **Matplotlib** is useful for visualizing data:
+
 `conda install -c conda-forge matplotlib`
 
 Let's also install **OpenCV**, a computer vision library used extensively in image processing:
+
 `conda install -c conda-forge opencv`
 
 Alright, now the last two libraries - TensorFlow and Keras. They're only available in pip (a package management system to install python libraries), not on conda. 
 Install **TensorFlow** by writing:
+
 `pip install --upgrade tensorflow insert_link`
+
 Replace _insert_link_ with one of the links on this web page: https://www.tensorflow.org/install/pip
 1. Choose Windows/Linux/Mac based on your machine's OS. 
 2. Make sure you choose the GPU-support version if your machine's got one.  
 
 And finally, install **Keras**:
+
 `pip install --upgrade keras`
 
 
 ## **Verifying installation**
 
 Again, simply open Jupyter notebook by opening your command prompt and activating your virtual environment (shown above) and then typing 
+
 `jupyter notebook`
 
 Now, try to import keras and tensorflow by typing
+
 `import keras`
+
 `import tensorflow`
 
 If this code runs, your installation was successful!
-
