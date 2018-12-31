@@ -9,11 +9,13 @@ https://www.anaconda.com/download/
 During installation, you'll get a prompt: whether you want to add Anaconda to your PATH variable. The installer recommends you don't but it's very useful to do so, since we'll use a lot of command prompt instructions to download libraries later. Go ahead and complete the installation. Open Spyder and Jupyter Notebook and run a Hello World program to make sure they're working fine. 
 
 
+
 ## **Installing packages for TensorFlow and Keras**
 
 Next up, we'll proceed with the **TensorFlow (tf) and Keras** installation. When you installed anaconda, all the libraries required for python are inside what's called the 'base' or the 'root' environment. For many reasons, it's always recommended that you install the **tf and keras packages in a virtual environment** but mainly because tf only has libraries that support Python 3.6 but as seen above, we've installed Python 3.7. This will mess up some of the already installed libraries in the root environment. 
 
 So, let's get going. Open up a command prompt.
+
 
 Create a virtual environment:
 
@@ -21,9 +23,11 @@ Create a virtual environment:
 
 Replace _myenv_ with any name you prefer. 
 
+
 Activate the environment:
 
 `activate myenv`
+
 
 Now, to start installing packages. We'll be doing this in the same command prompt. After activating your virtual environment, run the following lines of code **in the same order**. 
 
@@ -33,31 +37,39 @@ Let's start with **iPython** and **Jupyter**, because we'll need to work with Ju
 
 `conda install jupyter`
 
+
 Next, **Pandas** which contains a ton of tools for data preprocessing:
 
 `conda install pandas`
+
 
 Then comes **scipy**, which is a dependency of Keras (used for scientific computing):
 
 `conda install scipy`
 
+
 And **numpy**, (duh):
 
 `conda install -c anaconda numpy`
+
 
 Then, we'll need **scikit-learn** which contains a diverse range of machine learning models (again, duh):
 
 `conda install scikit-learn`
 
+
 **Matplotlib** is useful for visualizing data:
 
 `conda install -c conda-forge matplotlib`
+
 
 Let's also install **OpenCV**, a computer vision library used extensively in image processing:
 
 `conda install -c conda-forge opencv`
 
+
 Alright, now the last two libraries - TensorFlow and Keras. They're only available in pip (a package management system to install python libraries), not on conda. 
+
 Install **TensorFlow** by writing:
 
 `pip install --upgrade tensorflow insert_link`
@@ -71,11 +83,13 @@ And finally, install **Keras**:
 `pip install --upgrade keras`
 
 
+
 ## **Verifying installation**
 
 Again, simply open Jupyter notebook by opening your command prompt and activating your virtual environment (shown above) and then typing 
 
 `jupyter notebook`
+
 
 Now, try to import keras and tensorflow by typing
 
@@ -83,4 +97,4 @@ Now, try to import keras and tensorflow by typing
 
 `import tensorflow`
 
-If this code runs, your installation was successful!
+If this code runs, your Keras-TensorFlow installation was successful!
