@@ -78,8 +78,9 @@ Install **TensorFlow** by writing:
 `pip install --upgrade tensorflow insert_link`
 
 Replace _insert_link_ with one of the links on this web page: https://www.tensorflow.org/install/pip
-1. Choose Windows/Linux/Mac based on your machine's OS. 
-2. Make sure you choose the GPU-support version if your machine's got one.  
+1. Only choose between the Python 3.6 variants.
+2. Choose Windows/Linux/Mac based on your machine's OS. 
+3. Make sure you choose the GPU-support version if your machine's got one.  
 
 And finally, install **Keras**:
 
