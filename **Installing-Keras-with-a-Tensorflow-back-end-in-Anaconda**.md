@@ -1,4 +1,4 @@
-# **Installing Anaconda**
+## **Installing Anaconda**
 
 Use the following link to download and install it. Select the 64-bit graphical installer for Python 3.7.
 
@@ -9,7 +9,7 @@ https://www.anaconda.com/download/
 During installation, you'll get a prompt: whether you want to add Anaconda to your PATH variable. The installer recommends you don't but it's very useful to do so, since we'll use a lot of command prompt instructions to download libraries later. Go ahead and complete the installation. Open Spyder and Jupyter Notebook and run a Hello World program to make sure they're working fine. 
 
 
-# **Installing packages for TensorFlow and Keras**
+## **Installing packages for TensorFlow and Keras**
 
 Next up, we'll proceed with the **TensorFlow (tf) and Keras** installation. When you installed anaconda, all the libraries required for python are inside what's called the 'base' or the 'root' environment. For many reasons, it's always recommended that you install the **tf and keras packages in a virtual environment** but mainly because tf only has libraries that support Python 3.6 but as seen above, we've installed Python 3.7. This will mess up some of the already installed libraries in the root environment. 
 
@@ -57,7 +57,7 @@ And finally, install **Keras**:
 `pip install --upgrade keras`
 
 
-# **Verifying installation**
+## **Verifying installation**
 
 Again, simply open Jupyter notebook by opening your command prompt and activating your virtual environment (shown above) and then typing 
 `jupyter notebook`
