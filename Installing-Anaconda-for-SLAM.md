@@ -1,3 +1,6 @@
+Simultaneous Localization and Mapping involves the use of the quintessential Computer Vision library, OpenCV, to extract features and process them. It also requires the use of TensorFlow and Keras which will be useful for running neural nets. This tutorial covers the installation of these three libraries.
+
+
 ## **Installing Anaconda**
 
 Use the following link to download and install Anaconda Navigator. Select the 64-bit graphical installer for Python 3.7.
@@ -63,7 +66,7 @@ Then, we'll need **scikit-learn** which contains a diverse range of machine lear
 `conda install -c conda-forge matplotlib`
 
 
-Let's also install **OpenCV**, a computer vision library used extensively in image processing:
+Let's install **OpenCV**, a computer vision library used extensively in image processing:
 
 `conda install -c conda-forge opencv`
 
