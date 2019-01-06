@@ -7,7 +7,7 @@ Use the following link to download and install Anaconda Navigator. Select the 64
 
 https://www.anaconda.com/download/
 
-**Note:** If you're on Linux, choose the 32-bit installer.
+**Note:** If you're on a 32-bit system, choose the 32-bit installer.
 
 During installation, you'll get a prompt: whether you want to add Anaconda to your PATH variable. The installer recommends you don't but it's very useful to do so, since we'll use a lot of command prompt instructions to download libraries later. Go ahead and complete the installation. Open Spyder and Jupyter Notebook and run a Hello World program to make sure they're working fine. 
 
