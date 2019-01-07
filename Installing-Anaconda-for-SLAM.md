@@ -22,7 +22,7 @@ So, let's get going. Open up a command prompt.
 
 Create a virtual environment:
 
-`conda create --name myenv`
+`conda create -n myenv python=3.6 anaconda`
 
 Replace _myenv_ with any name you prefer. 
 
