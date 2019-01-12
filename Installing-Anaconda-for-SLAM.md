@@ -70,6 +70,8 @@ Let's install **OpenCV**, a computer vision library used extensively in image pr
 
 `conda install -c conda-forge opencv`
 
+**Note:** This installs the basic version of openCV which works fine but some of the patented algorithms and feature extractors like SIFT,SURF are moved to opencv-contrib. To install that (specific to Ubuntu 16.04 and Anaconda), there's a lot of packages and dependencies to be installed which is explained in detail here: http://machinelearninguru.com/computer_vision/installation/opencv/opencv.html
+
 
 Alright, now the last two libraries - TensorFlow and Keras. They're only available in pip (a package management system to install python libraries), not on conda. 
 
