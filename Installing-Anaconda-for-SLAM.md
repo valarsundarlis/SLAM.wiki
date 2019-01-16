@@ -77,7 +77,7 @@ Alright, now the last two libraries - TensorFlow and Keras. They're only availab
 
 Install **TensorFlow** by writing:
 
-`pip install --upgrade tensorflow insert_link`
+`pip install --upgrade insert_link`
 
 Replace _insert_link_ with one of the links on this web page: https://www.tensorflow.org/install/pip
 1. Only choose between the Python 3.6 variants.
