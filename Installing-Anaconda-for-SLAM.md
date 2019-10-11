@@ -1,4 +1,4 @@
-Simultaneous Localization and Mapping involves the use of the quintessential Computer Vision library, OpenCV, to extract features and process them. It also requires the use of TensorFlow and Keras which will be useful for running neural nets. This tutorial covers the installation of these three libraries.
+Simultaneous Localization and Mapping involves the use of the quintessential Computer Vision library - OpenCV, to extract features and process them. It also requires TensorFlow and Keras which will be useful for running neural nets. This tutorial covers the installation of these three libraries.
 
 
 ## **Installing Anaconda**
