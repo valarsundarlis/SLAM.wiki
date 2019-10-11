@@ -27,6 +27,7 @@ Create a virtual environment:
 Replace _myenv_ with any name you prefer. 
 
 
+
 Activate the environment:
 
 `activate myenv`
@@ -41,9 +42,11 @@ Let's start with **iPython** and **Jupyter**, because we'll need to work with Ju
 `conda install jupyter`
 
 
+
 Next, **Pandas** which contains a ton of tools for data preprocessing:
 
 `conda install pandas`
+
 
 
 Then comes **scipy**, which is a dependency of Keras (used for scientific computing):
@@ -51,9 +54,11 @@ Then comes **scipy**, which is a dependency of Keras (used for scientific comput
 `conda install scipy`
 
 
+
 And **numpy**, (duh):
 
 `conda install -c anaconda numpy`
+
 
 
 Then, we'll need **scikit-learn** which contains a diverse range of machine learning models (again, duh):
@@ -61,9 +66,11 @@ Then, we'll need **scikit-learn** which contains a diverse range of machine lear
 `conda install scikit-learn`
 
 
+
 **Matplotlib** is useful for visualizing data:
 
 `conda install -c conda-forge matplotlib`
+
 
 
 Let's install **OpenCV**, a computer vision library used extensively in image processing:
